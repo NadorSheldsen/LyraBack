@@ -1,0 +1,15 @@
+# Excluir dependencias y archivos temporales
+node_modules
+venv
+__pycache__
+*.pyc
+*.pyo
+*.pyd
+.env
+.DS_Store
+.git
+.gitignore
+npm-debug.log
+yarn-error.log
+build
+dist
